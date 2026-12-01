@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F3EE"/>
+  <ellipse cx="300" cy="498" rx="165" ry="20" fill="#141519" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="silkMain" x1="120" y1="110" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B1E24"/>
+      <stop offset="55%" stop-color="#6E1419"/>
+      <stop offset="100%" stop-color="#4B0D11"/>
+    </linearGradient>
+    <linearGradient id="silkFold" x1="200" y1="140" x2="420" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B02A31"/>
+      <stop offset="100%" stop-color="#76171C"/>
+    </linearGradient>
+  </defs>
+  <!-- Draped Silk Scarf Silhouette -->
+  <path d="M162 126 C220 96 365 98 432 134 C462 204 452 332 426 458 C356 476 238 480 170 448 C142 336 138 214 162 126 Z" fill="url(#silkMain)" stroke="#D4A64A" stroke-width="6"/>
+  <!-- Inner Ornamental Gold Frame -->
+  <path d="M188 152 C236 128 354 130 406 158 C428 220 422 326 400 432 C346 446 250 450 196 424 C174 328 170 222 188 152 Z" stroke="#E7C26B" stroke-opacity="0.7" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <!-- Silk Drape Fold -->
+  <path d="M214 140 C276 208 326 296 350 456 C294 468 232 464 190 448 C216 334 218 224 214 140 Z" fill="url(#silkFold)" fill-opacity="0.82"/>
+  <!-- Center Medallion Motif -->
+  <circle cx="302" cy="290" r="56" stroke="#E7C26B" stroke-width="2.5" fill="#5B1014" fill-opacity="0.65"/>
+  <circle cx="302" cy="290" r="36" stroke="#E7C26B" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M302 246 L312 280 L346 290 L312 300 L302 334 L292 300 L258 290 L292 280 Z" fill="#E7C26B" fill-opacity="0.85"/>
+</svg>

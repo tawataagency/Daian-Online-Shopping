@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F3EE"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#141519" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="knitEmerald" x1="160" y1="110" x2="440" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A34"/>
+      <stop offset="65%" stop-color="#162B27"/>
+      <stop offset="100%" stop-color="#0F1F1C"/>
+    </linearGradient>
+    <pattern id="knitRib" width="10" height="14" patternUnits="userSpaceOnUse">
+      <path d="M5 0V14" stroke="#2D524A" stroke-opacity="0.35" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <!-- Sleeves -->
+  <path d="M188 134 L112 222 L156 260 L194 218 Z" fill="#18302B" stroke="#0E1D1A" stroke-width="2"/>
+  <path d="M412 134 L488 222 L444 260 L406 218 Z" fill="#18302B" stroke="#0E1D1A" stroke-width="2"/>
+  <!-- Polo Body -->
+  <path d="M188 134 C220 118 250 114 300 114 C350 114 380 118 412 134 L416 474 C416 484 406 492 394 492 H206 C194 492 184 484 184 474 Z" fill="url(#knitEmerald)" stroke="#0E1D1A" stroke-width="2.5"/>
+  <path d="M188 134 C220 118 250 114 300 114 C350 114 380 118 412 134 L416 474 C416 484 406 492 394 492 H206 C194 492 184 484 184 474 Z" fill="url(#knitRib)"/>
+  <!-- Ribbed Hem -->
+  <rect x="184" y="458" width="232" height="32" rx="8" fill="#11231F" stroke="#2D524A" stroke-width="1.5"/>
+  <!-- Collar & Placket -->
+  <path d="M242 114 L272 178 L300 156 L328 178 L358 114 Z" fill="#23433C" stroke="#D4A64A" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="292" y="158" width="16" height="84" rx="4" fill="#10211E"/>
+  <circle cx="300" cy="182" r="4.5" fill="#D4A64A"/>
+  <circle cx="300" cy="212" r="4.5" fill="#D4A64A"/>
+</svg>

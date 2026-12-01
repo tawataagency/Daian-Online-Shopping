@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F3EE"/>
+  <ellipse cx="300" cy="526" rx="95" ry="16" fill="#141519" fill-opacity="0.1"/>
+  <defs>
+    <linearGradient id="goldCase" x1="190" y1="180" x2="410" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7C26B"/>
+      <stop offset="50%" stop-color="#B98427"/>
+      <stop offset="100%" stop-color="#8A5E14"/>
+    </linearGradient>
+    <linearGradient id="strapLeather" x1="250" y1="70" x2="350" y2="530" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#272523"/>
+      <stop offset="100%" stop-color="#141312"/>
+    </linearGradient>
+  </defs>
+  <!-- Top & Bottom Leather Strap -->
+  <path d="M242 74 C242 64 250 58 260 58 H340 C350 58 358 64 358 74 L350 184 H250 Z" fill="url(#strapLeather)"/>
+  <path d="M250 416 H350 L344 510 C342 522 324 532 300 532 C276 532 258 522 256 510 Z" fill="url(#strapLeather)"/>
+  <!-- Gold Lugs & Crown -->
+  <path d="M236 168 H260 V204 H236 Z M340 168 H364 V204 H340 Z M236 396 H260 V432 H236 Z M340 396 H364 V432 H340 Z" fill="url(#goldCase)"/>
+  <rect x="424" y="282" width="18" height="36" rx="5" fill="url(#goldCase)"/>
+  <!-- Watch Bezel & Dial -->
+  <circle cx="300" cy="300" r="126" fill="url(#goldCase)" stroke="#754D0D" stroke-width="2"/>
+  <circle cx="300" cy="300" r="108" fill="#141519"/>
+  <circle cx="300" cy="300" r="98" stroke="#C89B3C" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Hour Markers -->
+  <rect x="297" y="208" width="6" height="16" rx="2" fill="#E7C26B"/>
+  <rect x="297" y="376" width="6" height="16" rx="2" fill="#E7C26B"/>
+  <rect x="208" y="297" width="16" height="6" rx="2" fill="#E7C26B"/>
+  <rect x="376" y="297" width="16" height="6" rx="2" fill="#E7C26B"/>
+  <!-- Hands -->
+  <line x1="300" y1="300" x2="300" y2="236" stroke="#FAF8F4" stroke-width="5" stroke-linecap="round"/>
+  <line x1="300" y1="300" x2="350" y2="330" stroke="#E7C26B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="300" cy="300" r="7" fill="#E7C26B"/>
+</svg>

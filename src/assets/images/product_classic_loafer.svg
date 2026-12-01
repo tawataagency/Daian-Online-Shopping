@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F3EE"/>
+  <ellipse cx="305" cy="446" rx="205" ry="22" fill="#141519" fill-opacity="0.1"/>
+  <defs>
+    <linearGradient id="suedeBrown" x1="110" y1="220" x2="490" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8A5A36"/>
+      <stop offset="55%" stop-color="#6E4427"/>
+      <stop offset="100%" stop-color="#53321B"/>
+    </linearGradient>
+    <linearGradient id="soleDark" x1="100" y1="390" x2="500" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27201C"/>
+      <stop offset="100%" stop-color="#14110F"/>
+    </linearGradient>
+  </defs>
+  <!-- Shoe Upper -->
+  <path d="M108 380 C104 330 120 278 144 252 C164 274 206 286 246 270 C272 258 292 232 326 238 C362 246 392 290 452 324 C492 346 508 366 498 390 L108 390 Z" fill="url(#suedeBrown)" stroke="#482A16" stroke-width="2.5"/>
+  <!-- Penny Loafer Strap & Gold Bit -->
+  <path d="M276 266 C302 256 346 268 370 302 L344 326 C318 294 282 288 260 296 Z" fill="#59351E"/>
+  <rect x="304" y="274" width="38" height="12" rx="6" transform="rotate(24 304 274)" fill="#D4A64A" stroke="#8C6214" stroke-width="1.5"/>
+  <!-- Stitching Detail -->
+  <path d="M350 282 C386 306 420 330 462 346" stroke="#C99B6B" stroke-width="2" stroke-dasharray="5 5"/>
+  <!-- Collar Trim -->
+  <path d="M144 252 C168 278 212 288 250 268" stroke="#3C2211" stroke-width="4" stroke-linecap="round"/>
+  <!-- Stacked Heel & Sole -->
+  <path d="M106 390 H498 C504 404 494 414 472 416 H252 L222 426 H112 C104 426 102 414 106 390 Z" fill="url(#soleDark)"/>
+  <path d="M108 388 H496" stroke="#A36E12" stroke-width="2"/>
+</svg>

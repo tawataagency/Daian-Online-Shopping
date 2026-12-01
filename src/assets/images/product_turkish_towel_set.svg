@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F3EE"/>
+  <ellipse cx="300" cy="490" rx="185" ry="20" fill="#141519" fill-opacity="0.09"/>
+  <!-- Bottom Folded Bath Towel (Warm Taupe) -->
+  <rect x="128" y="346" width="344" height="114" rx="22" fill="#D8CEBE" stroke="#BFB29D" stroke-width="2"/>
+  <path d="M128 386 H472" stroke="#C5B9A5" stroke-width="2"/>
+  <rect x="128" y="424" width="344" height="10" fill="#A36E12" fill-opacity="0.45"/>
+  <!-- Middle Folded Towel (Soft Ivory) -->
+  <rect x="148" y="248" width="304" height="104" rx="20" fill="#EFEBE2" stroke="#D2C8B6" stroke-width="2"/>
+  <rect x="148" y="318" width="304" height="9" fill="#A36E12" fill-opacity="0.45"/>
+  <!-- Top Rolled Hand Towel (Cream White) -->
+  <rect x="172" y="160" width="256" height="94" rx="20" fill="#FAF8F3" stroke="#D7CEBE" stroke-width="2"/>
+  <rect x="172" y="222" width="256" height="8" fill="#A36E12" fill-opacity="0.55"/>
+  <!-- Gold Ribbon Band -->
+  <rect x="276" y="156" width="48" height="308" rx="6" fill="#C89B3C" fill-opacity="0.88"/>
+  <rect x="284" y="156" width="32" height="308" stroke="#FAF8F4" stroke-opacity="0.55" stroke-width="1.5"/>
+  <!-- Ribbon Bow Accent -->
+  <circle cx="300" cy="208" r="14" fill="#A36E12"/>
+</svg>

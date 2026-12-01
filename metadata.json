@@ -1,0 +1,8 @@
+{
+  "name": "دبی ترکیش آنلاین",
+  "description": "پیش‌نمایش فروشگاه اینترنتی دبی ترکیش آنلاین — فروش آنلاین انواع محصولات و کالاهای وارداتی از ترکیه و دبی، با تمرکز بر پوشاک، کفش، اکسسوری و محصولات متنوع مصرفی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
